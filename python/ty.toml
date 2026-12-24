@@ -1,0 +1,14 @@
+[src]
+include = ["src", "tests"]
+
+[environment]
+python-version = "3.13"
+
+[rules]
+possibly-unresolved-reference = "error"
+deprecated = "error"
+unused-ignore-comment = "error"
+blanket-ignore-comment = "error"
+
+[terminal]
+output-format = "concise"

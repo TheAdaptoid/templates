@@ -1,0 +1,24 @@
+[project]
+name = "python_template"
+description = "python template project"
+readme = "README.md"
+authors = [{ name = "TheAdaptoid", email = "mhwkmn22@gmail.com" }]
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+python-template = "python_template.main:main"
+
+[build-system]
+requires = ["uv_build>=0.14,<0.15"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
+]

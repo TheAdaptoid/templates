@@ -1,0 +1,32 @@
+target-version = "py313"
+output-format = "concise"
+line-length = 88
+
+lint.select = [
+    "F",     # Pyflakes
+    "E",     # Pycodestyle
+    "I",     # Import conventions
+    "C90",   # Complexity (Maximum depth of 10)
+    "D",     # Docstring style
+    "Q",     # Quotation style
+    "FAST",  # FastAPI-specific rules
+    "ANN",   # Type annotations
+    "B",     # Bugbear
+    "SIM",   # Simplifications
+    "ASYNC", # Async/Await
+    "UP",    # Modern Python syntax and APIs
+    "RUF",   # Ruff-specific correctness and quality
+    "S",     # Security-oriented checks
+    "T20",   # No print or pprint calls
+    "PERF",  # Common performance pitfalls
+    "TRY",   # Exception handling practices
+    "PT",    # pytest-specific practices
+    "PTH",   # Prefer pathlib APIs
+    "DTZ",   # Timezone-aware datetime practices
+    "N",     # Python naming conventions
+]
+
+lint.ignore = ["D203", "D212"]
+lint.per-file-ignores."tests/**" = [
+    "S101", # Assertions are a standard pytest mechanism.
+]
